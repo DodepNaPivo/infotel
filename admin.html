@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора - Инфотелеком</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-wifi"></i>
+                    <span>Инфотелеком</span>
+                </a>
+                <nav class="nav" id="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="services.html" class="nav-link">Услуги</a>
+                    <a href="tariffs.html" class="nav-link">Тарифы</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                    <a href="news.html" class="nav-link">Новости</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="account-section">
+        <div class="container">
+            <div class="account-container">
+                <div class="account-header">
+                    <div class="account-info">
+                        <h2>Панель администратора</h2>
+                        <p>admin@infotelecom.ru</p>
+                        <p><i class="fas fa-shield-alt"></i> Права администратора</p>
+                    </div>
+                    <a href="index.html" class="btn logout-btn">Выйти</a>
+                </div>
+
+                <div class="account-grid">
+                    <div class="account-card">
+                        <h3><i class="fas fa-clipboard-list"></i> Заявки на подключение</h3>
+                        <p><strong>Всего заявок:</strong> <span>0</span></p>
+                        <p><strong>Новых заявок:</strong> <span>0</span></p>
+                        <p><strong>В обработке:</strong> <span>0</span></p>
+                        <p><strong>Завершено:</strong> <span>0</span></p>
+                        <div style="margin-top: 1rem; max-height: 400px; overflow-y: auto;">
+                            <p style="color: var(--text-light);">Заявок пока нет</p>
+                        </div>
+                    </div>
+
+                    <div class="account-card">
+                        <h3><i class="fas fa-users"></i> Управление пользователями</h3>
+                        <p><strong>Всего пользователей:</strong> <span>0</span></p>
+                        <p><strong>Обычных пользователей:</strong> <span>0</span></p>
+                        <p><strong>Администраторов:</strong> <span>0</span></p>
+                        <div style="margin-top: 1rem; max-height: 300px; overflow-y: auto;">
+                            <p style="color: var(--text-light);">Пользователи не найдены</p>
+                        </div>
+                    </div>
+
+                    <div class="account-card">
+                        <h3><i class="fas fa-cog"></i> Управление услугами</h3>
+                        <p>Здесь можно управлять услугами и тарифами</p>
+                        <button class="btn btn-primary btn-block" style="margin-top: 1rem;">Управление тарифами</button>
+                        <button class="btn btn-secondary btn-block" style="margin-top: 0.5rem;">Управление услугами</button>
+                    </div>
+
+                    <div class="account-card">
+                        <h3><i class="fas fa-newspaper"></i> Управление новостями</h3>
+                        <p><strong>Всего новостей:</strong> <span>0</span></p>
+                        <a href="news.html" class="btn btn-primary btn-block" style="margin-top: 1rem;">Просмотр новостей</a>
+                        <button class="btn btn-secondary btn-block" style="margin-top: 0.5rem;">Добавить новость</button>
+                    </div>
+
+                    <div class="account-card">
+                        <h3><i class="fas fa-chart-line"></i> Статистика</h3>
+                        <p><strong>Активных подключений:</strong> <span>0</span></p>
+                        <p><strong>Новых регистраций за месяц:</strong> <span>0</span></p>
+                        <p><strong>Средний чек:</strong> <span>0 ₽</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-wifi"></i>
+                        <span>Инфотелеком</span>
+                    </a>
+                    <p class="footer-text">Надежный интернет-провайдер с многолетним опытом работы. Качество, скорость и забота о клиентах.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Интернет</a></li>
+                        <li><a href="services.html">Телевидение</a></li>
+                        <li><a href="services.html">Телефония</a></li>
+                        <li><a href="services.html">Видеонаблюдение</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Компания</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +7 (800) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@infotelecom.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Примерная, д. 1</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Инфотелеком. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
